@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>ForForum</title>
+	<link rel="stylesheet" href="main.css">
+</head>
+<body>
+	<div class="main">
+		<div class="header">
+			<div class="logo">
+				<img src="img/logo.png" alt=""><div>ForForum</div>
+			</div>
+			<div class="nav">
+				<div class="nav-item"><a href="#">Профиль</a></div>
+				<div class="nav-item"><a href="#">Темы</a></div>
+				<div class="nav-item"><a href="#">О нас</a></div>
+			</div>
+			<div class="user-info">
+				<div class="login"><a href="#">login</a></div>
+				<div class="signin"><a href="#">sign in</a></div>
+				<div class="exit"><a href="#">Выйти</a></div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="topics">
+				<div class="topics-header">
+					Все темы
+					<hr>
+				</div>
+				<div class="topics-wrapper"></div>
+				<div class="new-topic">
+					<hr>
+					<span class="new-topic-header">Создать новыю тему</span>
+					<br>
+					<input class="inp" type="text">
+					<span class="new-topic-btn">Создать</span>
+					<span class="new-message-btn">Отправить</span>
+					<span class="export-btn">Экспорт</span>
+				</div>
+			</div>
+			<div class="sidebar">
+				<div class="search">
+					Поиск <span class="filter">&nbsp;(Не отображать пустые темы) <input class="filter-input" type="checkbox"></span> <br> <input class="search-input" type="text">
+				</div>
+				<div class="search-results"></div>
+				<div class="popular-topics">
+					<span class="pt16">Популярные темы</span>
+					<hr>
+					<div class="popular-topics-wrapper"></div>
+				</div>
+			</div>
+		</div>
+		<div class="loginBlock">
+			<div class="loginBlock-header">Вход</div>
+			<div class="loginBlock-inputs">
+				<div class="login-input"><input class="li" type="text" placeholder="Никнейм"></div>
+				<div class="password-input"><input class="pi" type="password" placeholder="Пароль"></div>
+			</div>
+			<div class="loginBlock-submit">Войти</div>
+		</div>
+		<div class="signinBlock">
+			<div class="signinBlock-header">Регистрация</div>
+			<div class="signinBlock-inputs">
+				<div class="login-input"><input class="li" type="text" placeholder="Никнейм"></div>
+				<div class="password-input"><input class="pi" type="password" placeholder="Пароль"></div>
+				<div class="password-input"><input class="pi" type="password" placeholder="Повтор пароля"></div>
+			</div>
+			<div class="signinBlock-submit">Зарегистрироваться</div>
+		</div>
+		<div class="profile">
+			<div class="profile-img">
+				<img src="img/userWhite.png" alt="">
+			</div>
+			<div class="profile-content">
+				<div class="profile-user-name"></div>
+				<hr>
+				<div class="profile-age">
+					<span>Возраст: </span>
+					<span class="user-age">23</span>
+					<input class="user-age-input" type="text">
+					<img class="edit" src="img/edit.png" alt=""> 
+				</div>
+				<div>
+					<div class="user-description-header">Описание: </div>
+					<span class="user-description d1">Меня зовут Данила и я хотел бы работать в команде над сложными задачами и проектами, ставить цели и добиваться их. Основным направлением моей деятельности является разработка сайтов и веб приложений.</span>
+					<textarea class="user-description d2" rows="6"></textarea>
+					<img class="edit" src="img/edit.png" alt=""> 
+				</div>
+				<div class="edit-btn">Обновить данные</div>
+				<div class="statistics-btn">Статистика</div>
+			</div>
+		</div>
+		<div class="aboutus">
+			<div class="aboutus-header">О нас</div>
+			<div class="aboutus-content">Добро пожаловать на форум, посвященный современным достижениям в области физики. Этот проект был основан в 2025 году с целью создать платформу для обсуждения актуальных тем, обмена знаниями и взаимодействия между студентами, учеными и любителями физики.
+			<br><br>
+			Форум является частью журнала, посвященного популярной физике, где мы стремимся сделать сложные научные концепции доступными для широкой аудитории. Участники могут обсуждать последние открытия, научные эксперименты и теоретические разработки, а также задавать вопросы и делиться мнениями.</div>
+			<div class="scene">
+				<div class="cube">
+	                <div class="face front"></div>
+	                <div class="face back"></div>
+	                <div class="face left"></div>
+	                <div class="face right"></div>
+	                <div class="face top"></div>
+	                <div class="face bottom"></div>
+	            </div>
+			</div>
+		</div>
+		<div class="statistics">
+			<div class="statistics-header">
+				Статистика
+			</div>
+			<hr>
+			<div class="counts-wrapper">
+				<div class="users-count">
+					<div class="count-header">Пользователей: </div>
+					<div class="counter">0</div>
+				</div>
+				<div class="topics-count">
+					<div class="count-header">Тем: </div>
+					<div class="counter">0</div>
+				</div>
+				<div class="messages-count">
+					<div class="count-header">Сообщений: </div>
+					<div class="counter">0</div>
+				</div>
+			</div>
+			<div class="statistics-header">
+				Временное распределение сообщений
+			</div>
+			<div class="graph">
+				<div class="graph-colum-wrapper">
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+					<div class="graph-colum"></div>
+				</div>
+				<div class="time-scale">
+					<div class="ts-item">00:00</div>
+					<div class="ts-item">02:00</div>
+					<div class="ts-item">04:00</div>
+					<div class="ts-item">06:00</div>
+					<div class="ts-item">08:00</div>
+					<div class="ts-item">10:00</div>
+					<div class="ts-item">12:00</div>
+					<div class="ts-item">14:00</div>
+					<div class="ts-item">16:00</div>
+					<div class="ts-item">18:00</div>
+					<div class="ts-item">20:00</div>
+					<div class="ts-item">22:00</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="main.js"></script>
+</body>
+</html>
